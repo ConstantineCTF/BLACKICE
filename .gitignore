@@ -1,0 +1,29 @@
+# Compiled binaries
+*.exe
+payload
+payload.*
+blackice-server
+blackice-implant*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+enc.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Build artifacts
+payloads/implants/payload*
+payloads/server/*.exe
+
+# Keep serve.go
+!payloads/implants/serve.go
